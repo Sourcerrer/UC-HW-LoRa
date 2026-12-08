@@ -1,0 +1,58 @@
+MPN,Value,Description,Alternates
+CL21B475KOFNNNE,4.7 uF,"Capacitor, ceramic (MLCC), chip 0805, 4.7 uF, 16 V, X7R, +/-10 %",Murata GRM21BR71C475KA73L | TDK C2012X7R1C475K125AC | Yageo CC0805KKX7R7BB475
+GRM155R71C104KA88D,100 nF,"Capacitor, ceramic (MLCC), chip 0402, 100 nF, 16 V, X7R, +/-10 %",Samsung CL05B104KO5NNNC | TDK C1005X7R1C104K050BC | Yageo CC0402KRX7R7BB104
+C3225X7R1H475K250AB,4.7 uF,"Capacitor, ceramic (MLCC), chip 1210, 4.7 uF, 50 V, X7R, +/-10 %",Murata GRM32ER71H475KA88L | Samsung CL32B475KBUYNNE | Yageo CC1210KKX7R9BB475
+EEE-FK1H470P,47 uF,"Capacitor, aluminium electrolytic, SMD can 6.3 x 7.7 mm, 47 uF, 50 V, +/-20 %, 105 deg C (FK series)",Panasonic EEE-FT1H470AP | Nichicon UUD1H470MCL1GS | Nichicon UWT1H470MCL1GS
+CL21B106KOQNNNE,10 uF,"Capacitor, ceramic (MLCC), chip 0805, 10 uF, 16 V, X7R, +/-10 %",Murata GRM21BZ71C106KE15L | TDK C2012X7R1C106K125AC | Yageo CC0805KKX7R7BB106
+GRM155R71H472KA01D,4.7 nF,"Capacitor, ceramic (MLCC), chip 0402, 4.7 nF, 50 V, X7R, +/-10 %",Samsung CL05B472KB5NNNC | TDK C1005X7R1H472K050BA | Yageo CC0402KRX7R9BB472
+GRM155R71H102KA01D,1 nF,"Capacitor, ceramic (MLCC), chip 0402, 1 nF, 50 V, X7R, +/-10 %",Samsung CL05B102KB5NNNC | TDK C1005X7R1H102K050BA | Yageo CC0402KRX7R9BB102
+GRM155R71H103KA88D,10 nF,"Capacitor, ceramic (MLCC), chip 0402, 10 nF, 50 V, X7R, +/-10 %",Samsung CL05B103KB5NNNC | TDK C1005X7R1H103K050BB | Yageo CC0402KRX7R9BB103
+GRM155R71H104KE14D,100 nF,"Capacitor, ceramic (MLCC), chip 0402, 100 nF, 50 V, X7R, +/-10 %",Samsung CL05B104KB54PNC | TDK C1005X7R1H104K050BB | Yageo CC0402KRX7R9BB104
+GRM155R71H223KA12D,22 nF,"Capacitor, ceramic (MLCC), chip 0402, 22 nF, 50 V, X7R, +/-10 %",Samsung CL05B223KB5NNNC | TDK C1005X7R1H223K050BB | Yageo CC0402KRX7R9BB223
+B360A-13-F,60 V 3 A,"Diode, Schottky rectifier, 60 V, 3 A, SMA (DO-214AC)",
+SMBJ33CA,33 V,"Diode, TVS, bidirectional, 600 W, 33 V stand-off, SMB (DO-214AA)",
+SM712.TCT,-7/+12 V,"Diode, TVS array for RS-485, 2 lines, asymmetric -7 V / +12 V, 400 W, SOT-23",
+1N4148W-7-F,100 V,"Diode, small-signal switching, 100 V, 300 mA, SOD-123",
+SMF12CA,12 V,"Diode, TVS, bidirectional, 200 W, 12 V stand-off, SOD-123F",
+"BAT54S,215",30 V,"Diode, Schottky, dual in series, 30 V, 200 mA, SOT-23",
+SMBJ33A,33 V,"Diode, TVS, unidirectional, 600 W, 33 V stand-off, SMB (DO-214AA)",
+MF-MSMF075/33X-2,0.75 A,"Fuse, resettable PTC, 0.75 A hold, 33 V, chip 1812",
+MF-NSMF005/60X-2,50 mA,"Fuse, resettable PTC, 50 mA hold, 60 V, chip 1206",
+BLM15AG601SN1D,600R,"Ferrite bead, chip 0402, 600 ohm at 100 MHz, 300 mA",
+KH-SMA-K513-G,SMA,"Connector, RF, SMA jack (female), 50 ohm, right angle, through-hole PCB mount",
+1727010,2 pole,"Terminal block, PCB, screw, fixed, 2 poles, 3.81 mm pitch, horizontal entry, 1.5 mm2 wire (Phoenix MKDS 1/2-3.81)",
+USB4105-GF-A,USB-C,"Connector, USB Type-C receptacle, USB 2.0, 16 contacts, horizontal, SMT with through-hole shell pegs",
+A2541HWV-2x4P,2 x 4,"Connector, female socket, 2 rows x 4, 2.54 mm pitch, vertical, through-hole, gold contacts",
+SM04B-SRSS-TB(LF)(SN),4 pin,"Connector, wire-to-board header, JST SH, 4 pins, 1.0 mm pitch, right angle, SMD",
+1727023,3 pole,"Terminal block, PCB, screw, fixed, 3 poles, 3.81 mm pitch, horizontal entry, 1.5 mm2 wire (Phoenix MKDS 1/3-3.81)",
+43650-0400,4 pin,"Connector, wire-to-board header, Molex Micro-Fit 3.0, 4 circuits, 1 row, 3.00 mm pitch, right angle, through-hole",
+1727049,5 pole,"Terminal block, PCB, screw, fixed, 5 poles, 3.81 mm pitch, horizontal entry, 1.5 mm2 wire (Phoenix MKDS 1/5-3.81)",
+1727052,6 pole,"Terminal block, PCB, screw, fixed, 6 poles, 3.81 mm pitch, horizontal entry, 1.5 mm2 wire (Phoenix MKDS 1/6-3.81)",
+74438357047,4.7 uH,"Inductor, power, shielded molded, 4.7 uH, +/-20 %, SMD 4.0 x 4.0 mm (Wurth MAPI 4030)",
+"BCX56-16,115",80 V 1 A,"Transistor, bipolar NPN, 80 V, 1 A, 1.3 W, hFE 100-250, SOT-89",
+"BC847B,215",45 V,"Transistor, bipolar NPN, 45 V, 100 mA, hFE 200-450, SOT-23",
+RC0402JR-070RL,0R,"Resistor, chip 0402, 0 ohm jumper, 1/16 W, thick film",Panasonic ERJ-2GE0R00X | Vishay CRCW04020000Z0ED | UniOhm 0402WGF0000TCE
+RC0603FR-071ML,1M,"Resistor, chip 0603, 1 Mohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1004V | Vishay CRCW06031M00FKEA | UniOhm 0603WAF1004T5E
+RC0603FR-07147KL,147k,"Resistor, chip 0603, 147 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1473V | Vishay CRCW0603147KFKEA | UniOhm 0603WAF1473T5E
+RC0603FR-075R1KL,5.1k,"Resistor, chip 0603, 5.1 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF5101V | Vishay CRCW06035K10FKEA | UniOhm 0603WAF5101T5E
+RC0603FR-074R7KL,4.7k,"Resistor, chip 0603, 4.7 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF4701V | Vishay CRCW06034K70FKEA | UniOhm 0603WAF4701T5E
+RC0603FR-0710KL,10k,"Resistor, chip 0603, 10 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1002V | Vishay CRCW060310K0FKEA | UniOhm 0603WAF1002T5E
+RC0603FR-07120L,120R,"Resistor, chip 0603, 120 ohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1200V | Vishay CRCW0603120RFKEA | UniOhm 0603WAF1200T5E
+RC0603FR-07100KL,100k,"Resistor, chip 0603, 100 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1003V | Vishay CRCW0603100KFKEA | UniOhm 0603WAF1003T5E
+RC1206FR-073K9L,3.9k,"Resistor, chip 1206, 3.9 kohm, 1 %, 1/4 W, thick film",Panasonic ERJ-8ENF3901V | Vishay CRCW12063K90FKEA | UniOhm 1206W4F3901T5E
+RC0603FR-072R2KL,2.2k,"Resistor, chip 0603, 2.2 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF2201V | Vishay CRCW06032K20FKEA | UniOhm 0603WAF2201T5E
+RC0603FR-07220KL,220k,"Resistor, chip 0603, 220 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF2203V | Vishay CRCW0603220KFKEA | UniOhm 0603WAF2203T5E
+RT0603BRD0731R6KL,31.6k,"Resistor, chip 0603, 31.6 kohm, 0.1 %, 25 ppm/C, 1/10 W, thin film",Panasonic ERA-3AEB3162V | Vishay TNPW060331K6BEEA | Susumu RG1608P-3162-B-T5
+RT0603BRD0710KL,10k,"Resistor, chip 0603, 10 kohm, 0.1 %, 25 ppm/C, 1/10 W, thin film",Panasonic ERA-3AEB103V | Vishay TNPW060310K0BEEA | Susumu RG1608P-103-B-T5
+RC0603FR-0724L,24R,"Resistor, chip 0603, 24 ohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF24R0V | Vishay CRCW060324R0FKEA | UniOhm 0603WAF24R0T5E
+RT1206BRD07100RL,100R,"Resistor, chip 1206, 100 ohm, 0.1 %, 25 ppm/C, 1/4 W, thin film (4-20 mA shunt)",Panasonic ERA-8AEB101V | Vishay TNPW1206100RBEEA | Susumu RG3216P-101-B-T5
+RC0603FR-071KL,1k,"Resistor, chip 0603, 1 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1001V | Vishay CRCW06031K00FKEA | UniOhm 0603WAF1001T5E
+RC0603JR-070RL,0R,"Resistor, chip 0603, 0 ohm jumper, 1/10 W, thick film",Panasonic ERJ-3GEY0R00V | Vishay CRCW06030000Z0EA | UniOhm 0603WAF0000T5E
+219-2MST,2 pos,"Switch, DIP, 2 positions, SPST, SMD, tape-sealed",
+RAK3172-T-8-SM-NI,LoRa,"RF module, LoRa / LoRaWAN, STM32WLE5CC (Cortex-M4, 256 KB flash, 64 KB RAM), 8XX band (IN865 / EU868), TCXO +/-2.5 ppm, RF on pad (-NI, no antenna socket), stamp pads 15.5 x 15 mm, -40 to 85 deg C",
+LMR51420YDDCR,2 A,"IC, DC-DC buck regulator, synchronous, 4.5-36 V in, 2 A, 1.1 MHz, PFM light load, adjustable output, SOT-23-6",
+RT9080-33GJ5,3.3 V,"IC, LDO voltage regulator, 3.3 V fixed, 600 mA, 1.2-5.5 V in, 2 uA quiescent, TSOT-23-5",
+W25Q128JVSIQ,128 Mbit,"IC, memory, serial NOR flash, 128 Mbit (16 MB), SPI / dual / quad, 133 MHz, 2.7-3.6 V, SOIC-8 208 mil, -40 to 85 deg C",
+THVD1420DR,RS-485,"IC, RS-485 transceiver, half duplex, 3.0-5.5 V, 12 Mbps, +/-12 kV IEC ESD on bus pins, SOIC-8",
+LTV-217-C-G,3750 V,"Optocoupler, 1 channel, phototransistor output, CTR 200-400 %, 3750 Vrms isolation, SOP-4",
+TPS4H160BQPWPRQ1,40 V,"IC, high-side switch, quad, 4-40 V, 160 mohm per channel, adjustable current limit, current sense, AEC-Q100, HTSSOP-28 with thermal pad",

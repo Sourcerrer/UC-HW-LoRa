@@ -1,0 +1,60 @@
+Refs,Value,Footprint,MPN,Manufacturer,MPN_Alt,Qty,Notes,Unit_INR_100,Ext_INR_100,Price_Source
+"C3,C4",4.7u,Capacitor_SMD:C_0805_2012Metric,CL21B475KOFNNNE,Samsung,,2,item 53,0.50,1.00,"owner, edited board BOM"
+"C5,C6,C11,C12,C17,C21-C23",100n,Capacitor_SMD:C_0402_1005Metric,GRM155R71C104KA88D,Murata,,8,,0.50,4.00,"owner, edited board BOM"
+"C7,C9,C10,C30",4.7u,Capacitor_SMD:C_1210_3225Metric,C3225X7R1H475K250AB,TDK,,4,item 55; 50 V,0.50,2.00,"owner, edited board BOM"
+C8,47u,Capacitor_SMD:CP_Elec_6.3x7.7,EEE-FK1H470P,Panasonic,,1,"item 56; behind the diode, so a reversed input never reaches it",1.00,1.00,"owner, edited board BOM"
+"C13-C16,C18,C20",10u,Capacitor_SMD:C_0805_2012Metric,CL21B106KOQNNNE,Samsung,,6,"item 54; 16 V,item 54; TI: 2 x 10 uF at the buck output; 16 V",1.00,6.00,"owner, edited board BOM"
+C19,4.7n,Capacitor_SMD:C_0402_1005Metric,GRM155R71H472KA01D,Murata,,1,,0.50,0.50,"owner, edited board BOM"
+C24-C27,1n,Capacitor_SMD:C_0402_1005Metric,GRM155R71H102KA01D,Murata,,4,,0.50,2.00,"owner, edited board BOM"
+"C28,C29",10n,Capacitor_SMD:C_0402_1005Metric,GRM155R71H103KA88D,Murata,,2,,0.50,1.00,"owner, edited board BOM"
+C31,100n,Capacitor_SMD:C_0402_1005Metric,GRM155R71H104KE14D,Murata,,1,50 V: on the field 24 V (VS_DO),0.50,0.50,"owner, edited board BOM"
+C32-C35,22n,Capacitor_SMD:C_0402_1005Metric,GRM155R71H223KA12D,Murata,,4,50 V,0.50,2.00,"owner, edited board BOM"
+"D1,D3-D5",B360A,Diode_SMD:D_SMA,B360A-13-F,Diodes Inc,ST STPS2L60A,4,item 13,3.00,12.00,"owner, edited board BOM"
+D2,SMBJ33CA,Diode_SMD:D_SMB,SMBJ33CA,Littelfuse,,1,item 9; bidirectional: a reversed input (up to 32 V) does not make it conduct,7.00,7.00,estimate (ESTIMATE)
+"D6,D7",SM712,Package_TO_SOT_SMD:SOT-23,SM712.TCT,Semtech,,2,item 22; -7 V / +12 V RS-485 TVS,10.00,20.00,estimate (ESTIMATE)
+D8-D11,1N4148W,Diode_SMD:D_SOD-123,1N4148W-7-F,Diodes Inc,,4,item 27,1.00,4.00,"owner, edited board BOM"
+"D12,D14",SMF12CA,Diode_SMD:D_SOD-123F,SMF12CA,Littelfuse,,2,item 33,5.00,10.00,estimate (ESTIMATE)
+"D13,D15",BAT54S,Package_TO_SOT_SMD:SOT-23,"BAT54S,215",Nexperia,,2,item 34,2.00,4.00,estimate (ESTIMATE)
+D16-D20,SMBJ33A,Diode_SMD:D_SMB,SMBJ33A,Littelfuse,,5,items 9 / 38,7.00,35.00,estimate (ESTIMATE)
+F1,0.75A,Fuse:Fuse_1812_4532Metric,MF-MSMF075/33X-2,Bourns,,1,item 12,10.00,10.00,"owner, edited board BOM"
+F2-F5,50mA,Fuse:Fuse_1206_3216Metric,MF-NSMF005/60X-2,Bourns,,4,"item 23; 60 V, 50 mA hold - footprint to check (1206)",10.00,40.00,"owner, edited board BOM"
+FB1,600R@100MHz,Inductor_SMD:L_0402_1005Metric,BLM15AG601SN1D,Murata,,1,item 57,1.50,1.50,estimate (ESTIMATE)
+J1,SMA,Connector_Coaxial:SMA_Amphenol_901-143_Horizontal,KH-SMA-K513-G,Kinghelm,,1,item 42; right-angle THT through the housing wall; footprint to check against the Kinghelm drawing,37.00,37.00,R34 s5.7 (R24) (ESTIMATE)
+J3,DC IN 5-32V,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal,1727010,Phoenix Contact,DEGSON DG381S-3.81-02P-14-00A(H); Wurth WR-TBL 2213 691221320002 (TBC: check Wurth catalogue for the horizontal fixed variant),1,"item 43; pin 1 = 0 V, pin 2 = +",10.00,10.00,"owner, edited board BOM"
+J4,USB-C,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,USB4105-GF-A,GCT,,1,item 19,20.00,20.00,"owner, edited board BOM"
+J5,BATTERY,Connector_PinSocket_2.54mm:PinSocket_2x04_P2.54mm_Vertical,A2541HWV-2x4P,CJT (Changjiang Connectors),Samtec SSW-104-01-G-D,1,item 41; pin map per 02_Specifications 3.2,6.00,6.00,estimate (ESTIMATE)
+J6,I2C PORT,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,SM04B-SRSS-TB(LF)(SN),JST,any SH 1.0 mm 4-pin right-angle (LCSC clones),1,"item 82; I2C accessory port, Qwiic / STEMMA QT order: 1 GND, 2 3V3, 3 SDA, 4 SCL (02_Specifications 3.4)",15.00,15.00,estimate (ESTIMATE)
+J7,A B GND,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-3-3.81_1x03_P3.81mm_Horizontal,1727023,Phoenix Contact,DEGSON DG381S-3.81-03P-14-00A(H); Wurth WR-TBL 2213 691221320003 (TBC: check Wurth catalogue for the horizontal fixed variant),1,item 44,20.00,20.00,"owner, edited board BOM"
+"J8,J9",STACK BUS,Connector_Molex:Molex_Micro-Fit_3.0_43650-0400_1x04_P3.00mm_Horizontal,43650-0400,Molex,,2,"item 40; pin 1 BUS_V, 2 GND, 3 A, 4 B (02_Specifications 1.2)",20.00,40.00,"owner, edited board BOM"
+J10,DI1-DI4 COM,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-5-3.81_1x05_P3.81mm_Horizontal,1727049,Phoenix Contact,DEGSON DG381S-3.81-05P-14-00A(H); Wurth WR-TBL 2213 691221320005 (TBC: check Wurth catalogue for the horizontal fixed variant),1,item 47,20.00,20.00,"owner, edited board BOM"
+J11,AI1 AI2 GND,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-3-3.81_1x03_P3.81mm_Horizontal,1727023,Phoenix Contact,DEGSON DG381S-3.81-03P-14-00A(H); Wurth WR-TBL 2213 691221320003 (TBC: check Wurth catalogue for the horizontal fixed variant),1,item 45,20.00,20.00,"owner, edited board BOM"
+J12,DO1-DO4 24V 0V,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-6-3.81_1x06_P3.81mm_Horizontal,1727052,Phoenix Contact,DEGSON DG381S-3.81-06P-14-00A(H); Wurth WR-TBL 2213 691221320006 (TBC: check Wurth catalogue for the horizontal fixed variant),1,item 46,20.00,20.00,"owner, edited board BOM"
+L1,4.7uH,Inductor_SMD:L_Wuerth_MAPI-4030,74438357047,Wurth Elektronik,,1,item 15; footprint to check against 74438357047,35.00,35.00,estimate (ESTIMATE)
+"Q1,Q3",BCX56-16,Package_TO_SOT_SMD:SOT-89-3,"BCX56-16,115",Nexperia,,2,item 35; pass element of the 25 mA limiter,5.00,10.00,estimate (ESTIMATE)
+"Q2,Q4",BC847B,Package_TO_SOT_SMD:SOT-23,"BC847B,215",Nexperia,,2,item 36; limiter sense,1.00,2.00,estimate (ESTIMATE)
+R1,0,Resistor_SMD:R_0402_1005Metric,RC0402JR-070RL,Yageo,,1,item 6; pi-match series element,1.00,1.00,estimate (ESTIMATE)
+"R2,R4,R9",1M,Resistor_SMD:R_0603_1608Metric,RC0603FR-071ML,Yageo,,3,"TI maximum for RFBT: keep R4 / R5 next to FB, short FB trace,start about 4.0 V (DC IN 5 V through D4), stop 3.5 V; 3 uA at 4.5 V, 17 uA at 24 V",0.30,0.90,"owner, edited board BOM"
+"R3,R6,R24,R28,R32,R36",220k,Resistor_SMD:R_0603_1608Metric,RC0603FR-07220KL,Yageo,,6,"2 x 220 k in series = 440 k (was 442 k); start 4.0 V, stop 3.5 V,input ON reads low; 15 uA while ON (10 k drew 330 uA, LORA-4),second half of the 440 k (R3 + this)",0.30,1.80,"owner, edited board BOM"
+R5,147k,Resistor_SMD:R_0603_1608Metric,RC0603FR-07147KL,Yageo,,1,VCHG = 0.6 x (1 + 1M / 147k) = 4.68 V after D5; 4 uA,0.30,0.30,"owner, edited board BOM"
+"R7,R8",5.1k,Resistor_SMD:R_0603_1608Metric,RC0603FR-075R1KL,Yageo,,2,"Rd: sink, plain 5 V",0.30,0.60,"owner, edited board BOM"
+"R10,R11,R39,R44",4.7k,Resistor_SMD:R_0603_1608Metric,RC0603FR-074R7KL,Yageo,,4,"I2C pull-up (one pair for the bus),base bias of Q1",0.30,1.20,"owner, edited board BOM"
+"R12-R15,R19,R47-R51,R56",10k,Resistor_SMD:R_0603_1608Metric,RC0603FR-0710KL,Yageo,,11,"10 k: PA13 has its pull-up on at reset - keeps DO3 off,HOLD inactive,THER low = auto-retry after thermal shutdown,TI: 10 k series in every MCU line,deselected while the MCU is in reset,driver off in reset,driver off in reset; also holds BOOT0 low (boot from flash),write-protect inactive",0.30,3.30,"owner, edited board BOM"
+"R16,R17",120,Resistor_SMD:R_0603_1608Metric,RC0603FR-07120L,Yageo,,2,"field termination,stack-bus termination",0.30,0.60,"owner, edited board BOM"
+"R18,R20,R54,R55,R57",100k,Resistor_SMD:R_0603_1608Metric,RC0603FR-07100KL,Yageo,,5,"output off while the MCU is in reset,receiver off in reset (PA0 floats until firmware sets it),receiver off in reset (PB12 floats until firmware sets it)",0.30,1.50,"owner, edited board BOM"
+"R21,R22,R25,R26,R29,R30,R33,R34",3.9k,Resistor_SMD:R_1206_3216Metric,RC1206FR-073K9L,Yageo,,8,item 26; 2 in series,0.30,2.40,"owner, edited board BOM"
+"R23,R27,R31,R35",2.2k,Resistor_SMD:R_0603_1608Metric,RC0603FR-072R2KL,Yageo,,4,OFF threshold - value to confirm,0.30,1.20,"owner, edited board BOM"
+"R37,R42",31.6k,Resistor_SMD:R_0603_1608Metric,RT0603BRD0731R6KL,Yageo,,2,item 32; 10 V -> 2.40 V,0.30,0.60,"owner, edited board BOM"
+"R38,R43",10k,Resistor_SMD:R_0603_1608Metric,RT0603BRD0710KL,Yageo,,2,item 32,0.30,0.60,"owner, edited board BOM"
+"R40,R45",24,Resistor_SMD:R_0603_1608Metric,RC0603FR-0724L,Yageo,,2,limit about 0.6 V / 24 R = 25 mA,0.30,0.60,"owner, edited board BOM"
+"R41,R46",100,Resistor_SMD:R_1206_3216Metric,RT1206BRD07100RL,Yageo,,2,"item 31; 4-20 mA shunt, 0.1 %",0.30,0.60,"owner, edited board BOM"
+"R52,R53",1k,Resistor_SMD:R_0603_1608Metric,RC0603FR-071KL,Yageo,,2,"I_LIM = 2000 V / R_CL = 2.0 A per channel,current sense not read - keeps CS defined",0.30,0.60,"owner, edited board BOM"
+"R58,R59",0,Resistor_SMD:R_0603_1608Metric,RC0603JR-070RL,Yageo,,2,production only: leave out on development boards (SWD in use),0.30,0.60,same as the owner's 0603 resistor price
+SW1,TERM,Button_Switch_SMD:SW_DIP_SPSTx02_Slide_6.7x6.64mm_W8.61mm_P2.54mm_LowProfile,219-2MST,CTS,,1,"item 24; pole 1 field termination, pole 2 stack-bus termination; footprint to check",0.00,0.00,"owner, edited board BOM"
+U1,RAK3172-T-8-SM-NI,RF_Module:RAK3172,RAK3172-T-8-SM-NI,RAKwireless,"RAK3172-8-SM-NI (no TCXO, -20 to 85 C)",1,"item 1; India 8XX band (IN865), TCXO +/-2.5 ppm, RF on pad 12 (-NI); footprint: extend the pads for hand soldering",500.00,500.00,"owner, edited board BOM"
+U2,LMR51420YDDCR,Package_TO_SOT_SMD:TSOT-23-6,LMR51420YDDCR,Texas Instruments,,1,item 14; symbol LMR51430 (same SOT-23-6 pinout); PFM at light load; VFB 0.6 V,75.00,75.00,"owner, edited board BOM"
+U3,RT9080-33GJ5,Package_TO_SOT_SMD:TSOT-23-5,RT9080-33GJ5,Richtek,Microchip MCP1700T-3302E/TT on U3 (own SOT-23-3 footprint),1,"item 16; 600 mA, 2 uA Iq, 1.2-5.5 V in; symbol AP2112K-3.3 (same pins: VIN, GND, EN, NC, VOUT)",30.00,30.00,"owner, edited board BOM"
+U5,W25Q128JVSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,W25Q128JVSIQ,Winbond,,1,item 8,45.00,45.00,architecture estimate (ESTIMATE)
+"U6,U7",THVD1420DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,THVD1420DR,Texas Instruments,ST ST3485EBDR,2,item 21,50.00,100.00,LCSC C3235215 snapshot about USD 0.53 (ESTIMATE)
+U8-U11,LTV-217-C-G,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,LTV-217-C-G,Lite-On,,4,item 25; symbol LTV-817S (same pinout); footprint to check against LTV-217,8.00,32.00,"owner, edited board BOM"
+U12,TPS4H160BQPWPRQ1,Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm_ThermalVias,TPS4H160BQPWPRQ1,Texas Instruments,"TI TPS274160BRLHR (same functions, WQFN, not pin-compatible)",1,"item 37; quad 40 V 160 mOhm, adjustable current limit, current sense (version B); TI thermal pad 2.94 x 5.62 mm - footprint EP to check",150.00,150.00,"owner, edited board BOM"
+TOTAL,,,,,,,,,1368.90,"INR at 100 units, excl. GST and freight"

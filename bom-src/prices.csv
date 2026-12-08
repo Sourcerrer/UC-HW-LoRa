@@ -1,0 +1,78 @@
+MPN,Manufacturer,Price_INR_100,Source,Date,Notes
+RAK3172-T-8-SM-NI,RAKwireless,500,"owner, edited board BOM",2026-12-07,owner price
+TPS4H160BQPWPRQ1,Texas Instruments,150,"owner, edited board BOM",2026-12-07,owner price
+LMR51420YDDCR,Texas Instruments,75,"owner, edited board BOM",2026-12-07,owner price
+W25Q128JVSIQ,Winbond,45,architecture estimate,2026-12-03,ESTIMATE
+THVD1420DR,Texas Instruments,50,LCSC C3235215 snapshot about USD 0.53,2026-12-07,ESTIMATE
+RT9080-33GJ5,Richtek,30,"owner, edited board BOM",2026-12-07,owner price
+LTV-217-C-G,Lite-On,8,"owner, edited board BOM",2026-12-07,owner price
+C3225X7R1H475K250AB,TDK,0.5,"owner, edited board BOM",2026-12-07,owner price
+EEE-FK1H470P,Panasonic,1,"owner, edited board BOM",2026-12-07,owner price
+CL21B106KOQNNNE,Samsung,1,"owner, edited board BOM",2026-12-07,owner price
+CL21B475KOFNNNE,Samsung,0.5,"owner, edited board BOM",2026-12-07,owner price
+RT1206BRD07100RL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RT0603BRD0710KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RT0603BRD0731R6KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC1206FR-073K9L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-07*,Yageo,1.29,DigiKey India RC0603FR-0710KL (R34 s4),2026-12-03,ESTIMATE; applies to every RC0603FR-07 value
+RC0402JR-070RL,Yageo,1.0,estimate,2026-12-07,ESTIMATE
+GRM155R71C104KA88D,Murata,0.5,"owner, edited board BOM",2026-12-07,owner price
+GRM155R71H*,Murata,1,owner cap: ceramic capacitors at most INR 1,2026-12-08,"ESTIMATE; capped at INR 1 (owner, 2026-12-08); applies to every GRM155R71H value"
+B360A-13-F,Diodes Inc,3,"owner, edited board BOM",2026-12-07,owner price
+SMBJ33A,Littelfuse,7,estimate,2026-12-07,ESTIMATE
+SMBJ33CA,Littelfuse,7,estimate,2026-12-07,ESTIMATE
+SM712.TCT,Semtech,10,estimate,2026-12-07,ESTIMATE
+1N4148W-7-F,Diodes Inc,1,"owner, edited board BOM",2026-12-07,owner price
+SMF12CA,Littelfuse,5,estimate,2026-12-07,ESTIMATE
+"BAT54S,215",Nexperia,2,estimate,2026-12-07,ESTIMATE
+"BCX56-16,115",Nexperia,5,estimate,2026-12-07,ESTIMATE
+"BC847B,215",Nexperia,1,estimate,2026-12-07,ESTIMATE
+BLM15AG601SN1D,Murata,1.5,estimate,2026-12-07,ESTIMATE
+MF-MSMF075/33X-2,Bourns,10,"owner, edited board BOM",2026-12-07,"owner price - fuse, owner quote"
+MF-NSMF005/60X-2,Bourns,10,"owner, edited board BOM",2026-12-07,"owner price - fuse, owner quote"
+KH-SMA-K513-G,Kinghelm,37,R34 s5.7 (R24),2026-12-03,ESTIMATE
+USB4105-GF-A,GCT,20,"owner, edited board BOM",2026-12-07,owner price
+A2541HWV-2x4P,CJT (Changjiang Connectors),6,estimate,2026-12-07,ESTIMATE
+SM04B-SRSS-TB(LF)(SN),JST,15,estimate,2026-12-07,ESTIMATE; LCSC clones about INR 3
+1727010,Phoenix Contact,10,"owner, edited board BOM",2026-12-07,owner price
+1727023,Phoenix Contact,20,"owner, edited board BOM",2026-12-07,owner price
+1727049,Phoenix Contact,20,"owner, edited board BOM",2026-12-07,owner price
+1727052,Phoenix Contact,20,"owner, edited board BOM",2026-12-07,owner price
+43650-0400,Molex,20,"owner, edited board BOM",2026-12-07,owner price
+219-2MST,CTS,0,"owner, edited board BOM",2026-12-07,owner price
+74438357047,Wurth Elektronik,35,estimate,2026-12-07,ESTIMATE
+318020269,Seeed Technology,210,DigiKey EUR 2.12,2026-12-07,ESTIMATE; 868 MHz 2.8 dBi tilt whip SMA male
+RAKARJ20,RAKwireless,100,owner,2026-12-08,"owner price (2026-12-08); standard antenna from RAKwireless, local quote via IBIS Ventures pending; 2 dBi SMA; check SMA male (not RP-SMA)"
+ANT-8WHIP3H-SMA,RF Solutions,600,Farnell USD 6.08 at 250,2026-12-07,ESTIMATE; alternate antenna 3 dBi hinged
+PCB-LORA-2L,TBC,70,estimate,2026-12-08,"ESTIMATE; 2-layer ENIG, max 60 x 60 mm (or 40 x 60 mm), owner 2026-12-08"
+ENCL-45,TBC,100,architecture estimate,2026-12-03,ESTIMATE; no 45 mm V-0 housing verified
+970110324,Wurth Elektronik,12,estimate,2026-12-07,ESTIMATE
+RM3X6MM-2701,APM Hexseal,1.5,estimate,2026-12-07,ESTIMATE
+43645-0400,Molex,15,estimate,2026-12-07,ESTIMATE
+43030-0007,Molex,3,estimate,2026-12-07,ESTIMATE
+WIRE-JUMPER,TBC,10,estimate,2026-12-07,ESTIMATE; harness maker quote
+LABEL-FRONT,TBC,5,estimate,2026-12-07,ESTIMATE
+LABEL-RATING,TBC,3,estimate,2026-12-07,ESTIMATE
+BAG-ESD,TBC,5,estimate,2026-12-07,ESTIMATE
+CARTON,TBC,15,estimate,2026-12-07,ESTIMATE
+GRM155R71H472KA01D,Murata,0.5,"owner, edited board BOM",2026-12-07,owner price
+GRM155R71H102KA01D,Murata,0.5,"owner, edited board BOM",2026-12-07,owner price
+GRM155R71H103KA88D,Murata,0.5,"owner, edited board BOM",2026-12-07,owner price
+GRM155R71H104KE14D,Murata,0.5,"owner, edited board BOM",2026-12-07,owner price
+GRM155R71H223KA12D,Murata,0.5,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-071ML,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-07442KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-07147KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-075R1KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-074R7KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-0710KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-07120L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-072R2KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-07220KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-0724L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-071KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-07100KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+CELL-18650,TBC,100,owner: under INR 100 (architecture batt line),2026-12-07,"ESTIMATE; about 3,000 mAh, IEC 62133-2 / IS 16046-2 (BIS)"
+ADAPTER-12V-18W,TBC (bought in),520,architecture adapter line,2026-12-07,"UNVERIFIED; certified 12 V 18 W, one per stack or standalone module"
+RC0603JR-070RL,Yageo,0.3,same as the owner's 0603 resistor price,2026-12-08,"0 R link, production only"
+BATTERY-BOARD,-,150,owner: battery board + cell INR 250 (target 200),2026-12-08,"owner cost (2026-12-08): board 150 + cell 100 = 250; target battery board with battery within INR 200; parts sum in UC-HW-Battery-Board is 267.20"

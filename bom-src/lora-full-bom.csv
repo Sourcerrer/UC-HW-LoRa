@@ -1,0 +1,78 @@
+Sr No,Section,Item / Refs,Description / Value,Footprint,Manufacturer,MPN,Qty,Unit_INR_100,Ext_INR_100,Alternate,Notes,Price_Source
+1,A. LoRa board,"C3,C4",4.7u,Capacitor_SMD:C_0805_2012Metric,Samsung,CL21B475KOFNNNE,2,0.50,1.00,,item 53,"owner, edited board BOM"
+2,A. LoRa board,"C5,C6,C11,C12,C17,C21-C23",100n,Capacitor_SMD:C_0402_1005Metric,Murata,GRM155R71C104KA88D,8,0.50,4.00,,,"owner, edited board BOM"
+3,A. LoRa board,"C7,C9,C10,C30",4.7u,Capacitor_SMD:C_1210_3225Metric,TDK,C3225X7R1H475K250AB,4,0.50,2.00,,item 55; 50 V,"owner, edited board BOM"
+4,A. LoRa board,C8,47u,Capacitor_SMD:CP_Elec_6.3x7.7,Panasonic,EEE-FK1H470P,1,1.00,1.00,,"item 56; behind the diode, so a reversed input never reaches it","owner, edited board BOM"
+5,A. LoRa board,"C13-C16,C18,C20",10u,Capacitor_SMD:C_0805_2012Metric,Samsung,CL21B106KOQNNNE,6,1.00,6.00,,"item 54; 16 V,item 54; TI: 2 x 10 uF at the buck output; 16 V","owner, edited board BOM"
+6,A. LoRa board,C19,4.7n,Capacitor_SMD:C_0402_1005Metric,Murata,GRM155R71H472KA01D,1,0.50,0.50,,,"owner, edited board BOM"
+7,A. LoRa board,C24-C27,1n,Capacitor_SMD:C_0402_1005Metric,Murata,GRM155R71H102KA01D,4,0.50,2.00,,,"owner, edited board BOM"
+8,A. LoRa board,"C28,C29",10n,Capacitor_SMD:C_0402_1005Metric,Murata,GRM155R71H103KA88D,2,0.50,1.00,,,"owner, edited board BOM"
+9,A. LoRa board,C31,100n,Capacitor_SMD:C_0402_1005Metric,Murata,GRM155R71H104KE14D,1,0.50,0.50,,50 V: on the field 24 V (VS_DO),"owner, edited board BOM"
+10,A. LoRa board,C32-C35,22n,Capacitor_SMD:C_0402_1005Metric,Murata,GRM155R71H223KA12D,4,0.50,2.00,,50 V,"owner, edited board BOM"
+11,A. LoRa board,"D1,D3-D5",B360A,Diode_SMD:D_SMA,Diodes Inc,B360A-13-F,4,3.00,12.00,ST STPS2L60A,item 13,"owner, edited board BOM"
+12,A. LoRa board,D2,SMBJ33CA,Diode_SMD:D_SMB,Littelfuse,SMBJ33CA,1,7.00,7.00,,item 9; bidirectional: a reversed input (up to 32 V) does not make it conduct,estimate (ESTIMATE)
+13,A. LoRa board,"D6,D7",SM712,Package_TO_SOT_SMD:SOT-23,Semtech,SM712.TCT,2,10.00,20.00,,item 22; -7 V / +12 V RS-485 TVS,estimate (ESTIMATE)
+14,A. LoRa board,D8-D11,1N4148W,Diode_SMD:D_SOD-123,Diodes Inc,1N4148W-7-F,4,1.00,4.00,,item 27,"owner, edited board BOM"
+15,A. LoRa board,"D12,D14",SMF12CA,Diode_SMD:D_SOD-123F,Littelfuse,SMF12CA,2,5.00,10.00,,item 33,estimate (ESTIMATE)
+16,A. LoRa board,"D13,D15",BAT54S,Package_TO_SOT_SMD:SOT-23,Nexperia,"BAT54S,215",2,2.00,4.00,,item 34,estimate (ESTIMATE)
+17,A. LoRa board,D16-D20,SMBJ33A,Diode_SMD:D_SMB,Littelfuse,SMBJ33A,5,7.00,35.00,,items 9 / 38,estimate (ESTIMATE)
+18,A. LoRa board,F1,0.75A,Fuse:Fuse_1812_4532Metric,Bourns,MF-MSMF075/33X-2,1,10.00,10.00,,item 12,"owner, edited board BOM"
+19,A. LoRa board,F2-F5,50mA,Fuse:Fuse_1206_3216Metric,Bourns,MF-NSMF005/60X-2,4,10.00,40.00,,"item 23; 60 V, 50 mA hold - footprint to check (1206)","owner, edited board BOM"
+20,A. LoRa board,FB1,600R@100MHz,Inductor_SMD:L_0402_1005Metric,Murata,BLM15AG601SN1D,1,1.50,1.50,,item 57,estimate (ESTIMATE)
+21,A. LoRa board,J1,SMA,Connector_Coaxial:SMA_Amphenol_901-143_Horizontal,Kinghelm,KH-SMA-K513-G,1,37.00,37.00,,item 42; right-angle THT through the housing wall; footprint to check against the Kinghelm drawing,R34 s5.7 (R24) (ESTIMATE)
+22,A. LoRa board,J3,DC IN 5-32V,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal,Phoenix Contact,1727010,1,10.00,10.00,DEGSON DG381S-3.81-02P-14-00A(H); Wurth WR-TBL 2213 691221320002 (TBC: check Wurth catalogue for the horizontal fixed variant),"item 43; pin 1 = 0 V, pin 2 = +","owner, edited board BOM"
+23,A. LoRa board,J4,USB-C,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT,USB4105-GF-A,1,20.00,20.00,,item 19,"owner, edited board BOM"
+24,A. LoRa board,J5,BATTERY,Connector_PinSocket_2.54mm:PinSocket_2x04_P2.54mm_Vertical,CJT (Changjiang Connectors),A2541HWV-2x4P,1,6.00,6.00,Samtec SSW-104-01-G-D,item 41; pin map per 02_Specifications 3.2,estimate (ESTIMATE)
+25,A. LoRa board,J6,I2C PORT,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,JST,SM04B-SRSS-TB(LF)(SN),1,15.00,15.00,any SH 1.0 mm 4-pin right-angle (LCSC clones),"item 82; I2C accessory port, Qwiic / STEMMA QT order: 1 GND, 2 3V3, 3 SDA, 4 SCL (02_Specifications 3.4)",estimate (ESTIMATE)
+26,A. LoRa board,J7,A B GND,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-3-3.81_1x03_P3.81mm_Horizontal,Phoenix Contact,1727023,1,20.00,20.00,DEGSON DG381S-3.81-03P-14-00A(H); Wurth WR-TBL 2213 691221320003 (TBC: check Wurth catalogue for the horizontal fixed variant),item 44,"owner, edited board BOM"
+27,A. LoRa board,"J8,J9",STACK BUS,Connector_Molex:Molex_Micro-Fit_3.0_43650-0400_1x04_P3.00mm_Horizontal,Molex,43650-0400,2,20.00,40.00,,"item 40; pin 1 BUS_V, 2 GND, 3 A, 4 B (02_Specifications 1.2)","owner, edited board BOM"
+28,A. LoRa board,J10,DI1-DI4 COM,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-5-3.81_1x05_P3.81mm_Horizontal,Phoenix Contact,1727049,1,20.00,20.00,DEGSON DG381S-3.81-05P-14-00A(H); Wurth WR-TBL 2213 691221320005 (TBC: check Wurth catalogue for the horizontal fixed variant),item 47,"owner, edited board BOM"
+29,A. LoRa board,J11,AI1 AI2 GND,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-3-3.81_1x03_P3.81mm_Horizontal,Phoenix Contact,1727023,1,20.00,20.00,DEGSON DG381S-3.81-03P-14-00A(H); Wurth WR-TBL 2213 691221320003 (TBC: check Wurth catalogue for the horizontal fixed variant),item 45,"owner, edited board BOM"
+30,A. LoRa board,J12,DO1-DO4 24V 0V,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1-6-3.81_1x06_P3.81mm_Horizontal,Phoenix Contact,1727052,1,20.00,20.00,DEGSON DG381S-3.81-06P-14-00A(H); Wurth WR-TBL 2213 691221320006 (TBC: check Wurth catalogue for the horizontal fixed variant),item 46,"owner, edited board BOM"
+31,A. LoRa board,L1,4.7uH,Inductor_SMD:L_Wuerth_MAPI-4030,Wurth Elektronik,74438357047,1,35.00,35.00,,item 15; footprint to check against 74438357047,estimate (ESTIMATE)
+32,A. LoRa board,"Q1,Q3",BCX56-16,Package_TO_SOT_SMD:SOT-89-3,Nexperia,"BCX56-16,115",2,5.00,10.00,,item 35; pass element of the 25 mA limiter,estimate (ESTIMATE)
+33,A. LoRa board,"Q2,Q4",BC847B,Package_TO_SOT_SMD:SOT-23,Nexperia,"BC847B,215",2,1.00,2.00,,item 36; limiter sense,estimate (ESTIMATE)
+34,A. LoRa board,R1,0,Resistor_SMD:R_0402_1005Metric,Yageo,RC0402JR-070RL,1,1.00,1.00,,item 6; pi-match series element,estimate (ESTIMATE)
+35,A. LoRa board,"R2,R4,R9",1M,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-071ML,3,0.30,0.90,,"TI maximum for RFBT: keep R4 / R5 next to FB, short FB trace,start about 4.0 V (DC IN 5 V through D4), stop 3.5 V; 3 uA at 4.5 V, 17 uA at 24 V","owner, edited board BOM"
+36,A. LoRa board,"R3,R6,R24,R28,R32,R36",220k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07220KL,6,0.30,1.80,,"2 x 220 k in series = 440 k (was 442 k); start 4.0 V, stop 3.5 V,input ON reads low; 15 uA while ON (10 k drew 330 uA, LORA-4),second half of the 440 k (R3 + this)","owner, edited board BOM"
+37,A. LoRa board,R5,147k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07147KL,1,0.30,0.30,,VCHG = 0.6 x (1 + 1M / 147k) = 4.68 V after D5; 4 uA,"owner, edited board BOM"
+38,A. LoRa board,"R7,R8",5.1k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-075R1KL,2,0.30,0.60,,"Rd: sink, plain 5 V","owner, edited board BOM"
+39,A. LoRa board,"R10,R11,R39,R44",4.7k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074R7KL,4,0.30,1.20,,"I2C pull-up (one pair for the bus),base bias of Q1","owner, edited board BOM"
+40,A. LoRa board,"R12-R15,R19,R47-R51,R56",10k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-0710KL,11,0.30,3.30,,"10 k: PA13 has its pull-up on at reset - keeps DO3 off,HOLD inactive,THER low = auto-retry after thermal shutdown,TI: 10 k series in every MCU line,deselected while the MCU is in reset,driver off in reset,driver off in reset; also holds BOOT0 low (boot from flash),write-protect inactive","owner, edited board BOM"
+41,A. LoRa board,"R16,R17",120,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07120L,2,0.30,0.60,,"field termination,stack-bus termination","owner, edited board BOM"
+42,A. LoRa board,"R18,R20,R54,R55,R57",100k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07100KL,5,0.30,1.50,,"output off while the MCU is in reset,receiver off in reset (PA0 floats until firmware sets it),receiver off in reset (PB12 floats until firmware sets it)","owner, edited board BOM"
+43,A. LoRa board,"R21,R22,R25,R26,R29,R30,R33,R34",3.9k,Resistor_SMD:R_1206_3216Metric,Yageo,RC1206FR-073K9L,8,0.30,2.40,,item 26; 2 in series,"owner, edited board BOM"
+44,A. LoRa board,"R23,R27,R31,R35",2.2k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-072R2KL,4,0.30,1.20,,OFF threshold - value to confirm,"owner, edited board BOM"
+45,A. LoRa board,"R37,R42",31.6k,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0731R6KL,2,0.30,0.60,,item 32; 10 V -> 2.40 V,"owner, edited board BOM"
+46,A. LoRa board,"R38,R43",10k,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0710KL,2,0.30,0.60,,item 32,"owner, edited board BOM"
+47,A. LoRa board,"R40,R45",24,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-0724L,2,0.30,0.60,,limit about 0.6 V / 24 R = 25 mA,"owner, edited board BOM"
+48,A. LoRa board,"R41,R46",100,Resistor_SMD:R_1206_3216Metric,Yageo,RT1206BRD07100RL,2,0.30,0.60,,"item 31; 4-20 mA shunt, 0.1 %","owner, edited board BOM"
+49,A. LoRa board,"R52,R53",1k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-071KL,2,0.30,0.60,,"I_LIM = 2000 V / R_CL = 2.0 A per channel,current sense not read - keeps CS defined","owner, edited board BOM"
+50,A. LoRa board,"R58,R59",0,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603JR-070RL,2,0.30,0.60,,production only: leave out on development boards (SWD in use),same as the owner's 0603 resistor price
+51,A. LoRa board,SW1,TERM,Button_Switch_SMD:SW_DIP_SPSTx02_Slide_6.7x6.64mm_W8.61mm_P2.54mm_LowProfile,CTS,219-2MST,1,0.00,0.00,,"item 24; pole 1 field termination, pole 2 stack-bus termination; footprint to check","owner, edited board BOM"
+52,A. LoRa board,U1,RAK3172-T-8-SM-NI,RF_Module:RAK3172,RAKwireless,RAK3172-T-8-SM-NI,1,500.00,500.00,"RAK3172-8-SM-NI (no TCXO, -20 to 85 C)","item 1; India 8XX band (IN865), TCXO +/-2.5 ppm, RF on pad 12 (-NI); footprint: extend the pads for hand soldering","owner, edited board BOM"
+53,A. LoRa board,U2,LMR51420YDDCR,Package_TO_SOT_SMD:TSOT-23-6,Texas Instruments,LMR51420YDDCR,1,75.00,75.00,,item 14; symbol LMR51430 (same SOT-23-6 pinout); PFM at light load; VFB 0.6 V,"owner, edited board BOM"
+54,A. LoRa board,U3,RT9080-33GJ5,Package_TO_SOT_SMD:TSOT-23-5,Richtek,RT9080-33GJ5,1,30.00,30.00,Microchip MCP1700T-3302E/TT on U3 (own SOT-23-3 footprint),"item 16; 600 mA, 2 uA Iq, 1.2-5.5 V in; symbol AP2112K-3.3 (same pins: VIN, GND, EN, NC, VOUT)","owner, edited board BOM"
+55,A. LoRa board,U5,W25Q128JVSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,Winbond,W25Q128JVSIQ,1,45.00,45.00,,item 8,architecture estimate (ESTIMATE)
+56,A. LoRa board,"U6,U7",THVD1420DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments,THVD1420DR,2,50.00,100.00,ST ST3485EBDR,item 21,LCSC C3235215 snapshot about USD 0.53 (ESTIMATE)
+57,A. LoRa board,U8-U11,LTV-217-C-G,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,Lite-On,LTV-217-C-G,4,8.00,32.00,,item 25; symbol LTV-817S (same pinout); footprint to check against LTV-217,"owner, edited board BOM"
+58,A. LoRa board,U12,TPS4H160BQPWPRQ1,Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm_ThermalVias,Texas Instruments,TPS4H160BQPWPRQ1,1,150.00,150.00,"TI TPS274160BRLHR (same functions, WQFN, not pin-compatible)","item 37; quad 40 V 160 mOhm, adjustable current limit, current sense (version B); TI thermal pad 2.94 x 5.62 mm - footprint EP to check","owner, edited board BOM"
+,Subtotal A. LoRa board,,,,,,,,1368.90,,,
+59,B. Module,58,"PCB 2 layers FR-4 Tg 150, 1.6 mm, 1 oz, ENIG, max 60 x 60 mm (or 40 x 60 mm), 50 ohm coplanar RF trace",,TBC (Indian PCB fab),PCB-LORA-2L,1,70.00,70.00,TBC,Size limit owner 2026-12-08; outline from the housing fit study (D-37),estimate (ESTIMATE)
+60,B. Module,60,"Antenna 863-870 MHz whip, 2 dBi, SMA male, about 200 mm, vertical polarisation, omnidirectional; screws onto J1 (SMA female)",,RAKwireless,RAKARJ20,1,100.00,100.00,"Seeed Technology 318020269 (868 MHz, 2.8 dBi, SMA male, tilt, 195 mm). RF Solutions ANT-8WHIP3H-SMA (868 MHz, 3 dBi, hinged, 210 mm)","Owner 2026-12-08: antenna from RAKwireless; local quote via IBIS Ventures (RAK India) pending. 3 km line of sight. SMA male, not RP-SMA. Check VSWR at 865-867 MHz on the first boards (pi-match C1 / C2)",owner
+61,B. Module,59,"DIN-rail housing 45 mm, PC or PC/ABS UL 94 V-0, IP20, openings for terminals, USB-C and SMA",,TBC,ENCL-45,1,100.00,100.00,Phoenix Contact ME MAX 45 family,No 45 mm V-0 housing verified (D-37),architecture estimate (ESTIMATE)
+62,B. Module,61,"Receptacle housing Micro-Fit 3.0, 1 x 4 (stack-bus jumper, 2 per jumper)",,Molex,43645-0400,2,15.00,30.00,Wurth WR-MPC3 (TBC),One jumper per module,estimate (ESTIMATE)
+63,B. Module,62,"Crimp terminal Micro-Fit 3.0 female, 20-24 AWG",,Molex,43030-0007,8,3.00,24.00,Molex 43030-0001 (reel),With the jumper,estimate (ESTIMATE)
+64,B. Module,63,"Hook-up wire 20 AWG, 4 x about 80 mm, crimped and tested",,TBC (local harness maker),WIRE-JUMPER,1,10.00,10.00,TBC,Quote the jumper as a finished assembly,estimate (ESTIMATE)
+65,B. Module,64,"Standoff M3 x 11 mm F/F, brass nickel (battery-board mounting)",,Wurth Elektronik,970110324,4,12.00,48.00,Ettinger 05.03.111,Length to confirm with the battery-board header,estimate (ESTIMATE)
+66,B. Module,65,"Screw M3 x 6 mm pan head, A2 stainless",,APM Hexseal,RM3X6MM-2701,4,1.50,6.00,Any ISO 7045 M3 x 6 A2,Battery-board side screws ship with the battery board,estimate (ESTIMATE)
+67,B. Module,66,"Front label, polyester or PC, about 45 x 90 mm",,TBC (local label printer),LABEL-FRONT,1,5.00,5.00,TBC,Artwork TBC,estimate (ESTIMATE)
+68,B. Module,67,"Rating and serial label with QR code (serial, board revision), WPC/BIS space",,TBC (local label printer),LABEL-RATING,1,3.00,3.00,TBC,Artwork TBC,estimate (ESTIMATE)
+69,B. Module,68,"Static-shielding bag, resealable, about 150 x 200 mm",,TBC,BAG-ESD,1,5.00,5.00,TBC,,estimate (ESTIMATE)
+70,B. Module,69,"Printed carton with insert, about 130 x 70 x 120 mm",,TBC,CARTON,1,15.00,15.00,TBC,Antenna packed loose in the carton,estimate (ESTIMATE)
+,Subtotal B. Module,,,,,,,,416.00,,,
+71,C. Power source and accessories,B2,"Battery board, LoRa version (BQ25185 power-path charger, DW01A / FS8205A protection, 18650 holder), assembled - parts per UC-HW-Battery-Board bom/",,-,BATTERY-BOARD,1,150.00,150.00,"Adapter 12 V 18 W instead of B2 + B3 (INR 520, UNVERIFIED): adapter build","Power source: either battery (B2 + B3) or adapter, never both; plugs onto J5",owner: battery board + cell INR 250 (target 200)
+72,C. Power source and accessories,B3,"18650 Li-ion cell, about 3,000 mAh, IEC 62133-2 / IS 16046-2 (BIS registered), user-replaceable",,TBC,CELL-18650,1,100.00,100.00,-,With B2; not fitted in the adapter build,owner: under INR 100 (architecture batt line) (ESTIMATE)
+73,C. Power source and accessories,B4,"Adapter 12 V 18 W, certified, bought in - adapter build instead of B2 + B3",,TBC (bought in),ADAPTER-12V-18W,0,520.00,,5 V USB-C adapter (USB-only build),Not in the TOTAL: either battery (B2 + B3) or adapter. Adapter build total INR 2304.90,architecture adapter line
+,Subtotal C. Power source (battery build),,,,,,,,250.00,,,
+,TOTAL,,,,,,,,2034.90,,"LoRa module, battery build, INR at 100 units, excl. GST and freight",

@@ -1,0 +1,17 @@
+Item,Group,Description,Manufacturer,MPN,Qty,Alternate,Notes,Unit_INR_100,Ext_INR_100,Price_Source
+B1,Board,"LoRa main board, assembled - parts per bom/lora-board-bom.csv (KiCad export)",-,LORA-BOARD,1,-,Board revision in the title block,1368.90,1368.90,sum of lora-board-bom.csv
+58,PCB,"PCB 2 layers FR-4 Tg 150, 1.6 mm, 1 oz, ENIG, max 60 x 60 mm (or 40 x 60 mm), 50 ohm coplanar RF trace",TBC (Indian PCB fab),PCB-LORA-2L,1,TBC,Size limit owner 2026-12-08; outline from the housing fit study (D-37),70.00,70.00,estimate (ESTIMATE)
+60,Antenna,"Antenna 863-870 MHz whip, 2 dBi, SMA male, about 200 mm, vertical polarisation, omnidirectional; screws onto J1 (SMA female)",RAKwireless,RAKARJ20,1,"Seeed Technology 318020269 (868 MHz, 2.8 dBi, SMA male, tilt, 195 mm). RF Solutions ANT-8WHIP3H-SMA (868 MHz, 3 dBi, hinged, 210 mm)","Owner 2026-12-08: antenna from RAKwireless; local quote via IBIS Ventures (RAK India) pending. 3 km line of sight. SMA male, not RP-SMA. Check VSWR at 865-867 MHz on the first boards (pi-match C1 / C2)",100.00,100.00,owner
+59,Enclosure,"DIN-rail housing 45 mm, PC or PC/ABS UL 94 V-0, IP20, openings for terminals, USB-C and SMA",TBC,ENCL-45,1,Phoenix Contact ME MAX 45 family,No 45 mm V-0 housing verified (D-37),100.00,100.00,architecture estimate (ESTIMATE)
+61,Stack bus,"Receptacle housing Micro-Fit 3.0, 1 x 4 (stack-bus jumper, 2 per jumper)",Molex,43645-0400,2,Wurth WR-MPC3 (TBC),One jumper per module,15.00,30.00,estimate (ESTIMATE)
+62,Stack bus,"Crimp terminal Micro-Fit 3.0 female, 20-24 AWG",Molex,43030-0007,8,Molex 43030-0001 (reel),With the jumper,3.00,24.00,estimate (ESTIMATE)
+63,Stack bus,"Hook-up wire 20 AWG, 4 x about 80 mm, crimped and tested",TBC (local harness maker),WIRE-JUMPER,1,TBC,Quote the jumper as a finished assembly,10.00,10.00,estimate (ESTIMATE)
+64,Fixings,"Standoff M3 x 11 mm F/F, brass nickel (battery-board mounting)",Wurth Elektronik,970110324,4,Ettinger 05.03.111,Length to confirm with the battery-board header,12.00,48.00,estimate (ESTIMATE)
+65,Fixings,"Screw M3 x 6 mm pan head, A2 stainless",APM Hexseal,RM3X6MM-2701,4,Any ISO 7045 M3 x 6 A2,Battery-board side screws ship with the battery board,1.50,6.00,estimate (ESTIMATE)
+66,Labels,"Front label, polyester or PC, about 45 x 90 mm",TBC (local label printer),LABEL-FRONT,1,TBC,Artwork TBC,5.00,5.00,estimate (ESTIMATE)
+67,Labels,"Rating and serial label with QR code (serial, board revision), WPC/BIS space",TBC (local label printer),LABEL-RATING,1,TBC,Artwork TBC,3.00,3.00,estimate (ESTIMATE)
+68,Packaging,"Static-shielding bag, resealable, about 150 x 200 mm",TBC,BAG-ESD,1,TBC,,5.00,5.00,estimate (ESTIMATE)
+69,Packaging,"Printed carton with insert, about 130 x 70 x 120 mm",TBC,CARTON,1,TBC,Antenna packed loose in the carton,15.00,15.00,estimate (ESTIMATE)
+B2,Power source,"Battery board, LoRa version (BQ25185 power-path charger, DW01A / FS8205A protection, 18650 holder), assembled - parts per UC-HW-Battery-Board bom/",-,BATTERY-BOARD,1,"Adapter 12 V 18 W instead of B2 + B3 (INR 520, UNVERIFIED): adapter build","Power source: either battery (B2 + B3) or adapter, never both; plugs onto J5",150.00,150.00,owner: battery board + cell INR 250 (target 200)
+B3,Power source,"18650 Li-ion cell, about 3,000 mAh, IEC 62133-2 / IS 16046-2 (BIS registered), user-replaceable",TBC,CELL-18650,1,-,With B2; not fitted in the adapter build,100.00,100.00,owner: under INR 100 (architecture batt line) (ESTIMATE)
+TOTAL,,,,,,,,,2034.90,"INR at 100 units, excl. GST and freight; battery build (adapter build: replace B2 + B3 by the adapter)"
