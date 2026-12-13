@@ -22,3 +22,7 @@ Thumbs.db
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# LibreOffice / office lock files
+.~lock.*#
+~$*
