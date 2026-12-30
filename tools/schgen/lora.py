@@ -16,7 +16,7 @@ from schgen import Design                                            # noqa: E40
 from symlib import SymLib                                            # noqa: E402
 from draw import Block, G                                            # noqa: E402
 from pack import make_page                                           # noqa: E402
-from parts import (S, R, R01, C, RAK, NOR, THVD, SM712, PTC50, PTC750, DIP2, OPTO, D4148, SHUNT, SMF12,  # noqa: E402
+from parts import (S, R, R01, C, RAK, NOR, THVD, SM712, PTC50, RSURGE_56, PTC750, DIP2, OPTO, D4148, SHUNT, SMF12,  # noqa: E402
                    BAT54S, BCX56, BC847, TPS274, TVS33, SCHOTTKY, BUCK, L47, USBC, FB600,
                    SMA, MICROFIT, BATSOCK, I2CPORT, TAG, SJ, TERM)
 
@@ -372,7 +372,7 @@ def nor_flash(D):
 
 # ====================================================================== field RS-485
 def rs485_field(D):
-    b = Block(D, "rs485", "Field RS-485 (Modbus RTU) - THVD1420, PTCs, TVS, switchable termination")
+    b = Block(D, "rs485", "Field RS-485 (protocol set by configuration) - THVD1420, PTCs, TVS, switchable termination")
     u = b.add(THVD, "U1", 45.72, 30.48)
     b.pin_lab(u, "RO", "RS485_RX", 2)
     b.pin_lab(u, "~{RE}", "RS485_RE", 2)
@@ -381,10 +381,13 @@ def rs485_field(D):
     b.pin_rail(u, "VCC", "+3V3")
     b.gnd(b.P(u, "GND"))
     b.decap(C("100n"), "C1", 25.4, 10.16)
-    for pin, ref, net, gap in (("A", "F1", "RS485_A", G), ("B", "F2", "RS485_B", 6 * G)):
-        st = b.stub(u, pin, 1)
-        _, e = b.series(PTC50, ref, st, gap=gap)
-        b.lab(net, b.w(e, (e[0] + 2 * G, e[1])), "r")
+    b.pin_lab(u, "A", "485_A", 2)
+    b.pin_lab(u, "B", "485_B", 2)
+    # bus side: PTCs at the terminal, TVS and termination behind them, so a 24 V miswire trips the PTCs before anything burns
+    for net, ref, out, y, gap in (("485_A", "F1", "RS485_A", 20.32, G), ("485_B", "F2", "RS485_B", 25.4, 5 * G)):
+        b.lab(net, (86.36, y), "l")
+        _, e = b.series(PTC50, ref, (86.36, y), gap=gap)
+        b.lab(out, b.w(e, (86.36 + 11 * G, y)), "r")
     pull(b, "RS485_DE", "R1", 20.32, 58.42, rail=None, note="driver off in reset; also holds BOOT0 low (boot from flash)")
     pull(b, "RS485_RE", "R4", 33.02, 58.42, val="100k", note="receiver off in reset (PB12 floats until firmware sets it)")
     t = conn_fields(b, b.add_at(TERM(3, "A B GND", "1727023", "item 44"), "J1", "1", (154.94, 22.86)))
@@ -392,24 +395,27 @@ def rs485_field(D):
     b.pin_lab(t, "2", "RS485_B", 2)
     b.gnd(b.stub(t, "3", 2))
     tv = b.add(SM712, "D1", 88.9, 50.8)
-    b.pin_lab(tv, "1", "RS485_A", 1)
-    b.pin_lab(tv, "2", "RS485_B", 1)
+    b.pin_lab(tv, "1", "485_A", 1)
+    b.pin_lab(tv, "2", "485_B", 1)
     b.gnd(b.P(tv, "3"))
     # termination DIP: pole 1 field, pole 2 stack bus
-    sw = b.add(DIP2, "SW1", 129.54, 53.34)
+    sw = b.add(DIP2, "SW1", 129.54, 60.96)
     p4, p3 = b.P(sw, "4"), b.P(sw, "3")
-    r2 = b.add_at(R("120", "0603", notes="field termination"), "R2", "2", (p4[0] + 2 * G, p4[1] - 2 * G))
+    r2 = b.add_at(RSURGE_56, "R2", "2", (p4[0] + 2 * G, p4[1] - G))
     b.w(p4, (p4[0] + 2 * G, p4[1]), b.P(r2, "2"))
-    b.lab("RS485_B", b.w(b.P(r2, "1"), (b.P(r2, "1")[0], b.P(r2, "1")[1] - G)), "u")
+    r5 = b.add_at(RSURGE_56, "R5", "2", b.P(r2, "1"))
+    b.lab("485_B", b.w(b.P(r5, "1"), (b.P(r5, "1")[0], b.P(r5, "1")[1] - G)), "u")
     r3 = b.add_at(R("120", "0603", notes="stack-bus termination"), "R3", "1", (p3[0] + 6 * G, p3[1] + 2 * G))
     b.w(p3, (p3[0] + 6 * G, p3[1]), b.P(r3, "1"))
     b.lab("SB_B", b.w(b.P(r3, "2"), (b.P(r3, "2")[0], b.P(r3, "2")[1] + G)), "d")
-    b.lab("RS485_A", b.w(b.P(sw, "1"), (b.P(sw, "1")[0] - G, b.P(sw, "1")[1])), "l")
+    b.lab("485_A", b.w(b.P(sw, "1"), (b.P(sw, "1")[0] - G, b.P(sw, "1")[1])), "l")
     b.lab("SB_A", b.w(b.P(sw, "2"), (b.P(sw, "2")[0] - G, b.P(sw, "2")[1])), "l")
-    b.explain('HOW IT WORKS', 'Half-duplex RS-485 to field devices (Modbus RTU) on USART1. DE is a GPIO on PH3 (BOOT0 pad), switched by firmware;',
-              'R1 keeps it low (driver off) in reset and keeps BOOT0 low. ~RE on PB12 (R4 holds it off in reset): firmware turns the receiver on only',
-              'while it waits for a reply; DE low + ~RE high = shutdown, under 1 uA instead of about 0.7 mA (LORA-4).',
-              'F1/F2 (60 V PTCs) and D1 (SM712, -7/+12 V) survive mis-wiring and surge. SW1 pole 1 switches the 120 R field termination;',
+    b.explain('HOW IT WORKS', 'Half-duplex RS-485 to field devices on USART1, protocol set by configuration (PRD FB-5). DE is a GPIO on PH3 (BOOT0 pad), switched by firmware;',
+              'R1 keeps it low (driver off) in reset and keeps BOOT0 low. ~RE on PB12 (R4 holds it off in reset). As a bus master, firmware turns the',
+              'receiver on only while it waits for a reply; DE low + ~RE high = shutdown, under 1 uA instead of about 0.7 mA (LORA-4).',
+              'Protocols that have to listen all the time (Modbus slave, BACnet MS/TP) keep the receiver on and shorten battery life.',
+              'F1/F2 (60 V PTCs) sit at the terminal, D1 (SM712, -7/+12 V) and the termination behind them: a 24 V miswire trips the PTCs before',
+              'anything burns. SW1 pole 1 switches the 120 R field termination (R2 + R5, pulse-proof);',
               'pole 2 switches the stack-bus termination (SB_A/SB_B). No bias resistors: the THVD1420 receiver is failsafe. Not isolated.',
               '', mcu("RS485_TX", "RS485_RX", "RS485_DE", "RS485_RE"))
     return b.finish()
@@ -441,10 +447,11 @@ def stack_bus(D):
         b.gnd(b.w(g2, (g2[0], g2[1] + 4 * G)))
         b.pin_lab(j, "3", "SB_A", 2)
         b.pin_lab(j, "4", "SB_B", 2)
-    b.explain('HOW IT WORKS', 'Non-isolated RS-485 between modules (2 Mbit/s proposed), USART2 with hardware DE.',
+    b.explain('HOW IT WORKS', 'Non-isolated RS-485 between modules at 115,200 baud, USART2 with hardware DE.',
               '~RE on PA0 (R2 holds it off in reset): listening in a stack, shut down (under 1 uA) when the node runs on its own (LORA-4).',
               'J1 and J2 pass BUS_V, GND, A, B straight through, so modules stack in any order. D1 clamps surges on the bus pair.',
-              'Termination: pole 2 of the DIP switch in the field RS-485 block.', '', mcu("SB_TX", "SB_RX", "SB_DE", "SB_RE"))
+              'Termination: pole 2 of the DIP switch in the field RS-485 block.',
+              'Only modules connect here, never field devices (owner, 2026-12-28). Token passing, encrypted (02_Specifications 1.4, 1.5).', '', mcu("SB_TX", "SB_RX", "SB_DE", "SB_RE"))
     return b.finish()
 
 

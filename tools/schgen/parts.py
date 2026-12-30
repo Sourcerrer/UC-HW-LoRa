@@ -13,16 +13,24 @@ def S(lib, val, fp, mpn="", mfr="", alt="", notes="", dnp=False, in_bom=True):
             "f": {"MPN": mpn, "Manufacturer": mfr, "MPN_Alt": alt, "Notes": notes}}
 
 
+def rcode(val):
+    """Yageo value code: the multiplier letter replaces the decimal point (4.7k -> 4K7, 10k -> 10K, 100 -> 100R)."""
+    v = val.upper()
+    if v[-1] not in "KM":
+        return v.replace(".", "R") if "." in v else v + "R"
+    return v[:-1].replace(".", v[-1]) if "." in v else v
+
+
 def R(val, size="0603", mpn=None, mfr="Yageo", notes="", dnp=False):
     if mpn is None:
-        code = val.replace(".", "R").upper()
+        code = rcode(val)
         mpn = {"0402": "RC0402FR-07%sL", "0603": "RC0603FR-07%sL", "1206": "RC1206FR-07%sL"}[size] % code
     return S("Device:R", val, FPR[size], mpn, mfr, notes=notes, dnp=dnp)
 
 
 def R01(val, notes=""):
     """0.1 % 25 ppm thin film, 0603 (BOM item 32)."""
-    return R(val, mpn="RT0603BRD07%sL" % val.replace(".", "R").upper(), notes=notes)
+    return R(val, mpn="RT0603BRD07%sL" % rcode(val), notes=notes)
 
 
 def C(val, size="0402", mpn=None, mfr=None, notes="", dnp=False):
@@ -46,6 +54,8 @@ NOR = S("Memory_Flash:W25Q128JVS", "W25Q128JVSIQ", "Package_SO:SOIC-8_5.3x5.3mm_
 THVD = S("Interface_UART:THVD1420D", "THVD1420DR", "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", "THVD1420DR",
          "Texas Instruments", alt="ST ST3485EBDR", notes="item 21")
 SM712 = S("Diode:SM712_SOT23", "SM712", SOT23, "SM712.TCT", "Semtech", notes="item 22; -7 V / +12 V RS-485 TVS")
+RSURGE_56 = S("Device:R", "56", FPR["1206"], "ERJ-P08F56R0V", "Panasonic", "Vishay CRCW120656R0FKEAHP (pulse-proof, drop-in)",
+              notes="half of the 120 R termination, 0.66 W pulse-proof: stands 24 V until the PTCs trip")
 PTC50 = S("Device:Polyfuse", "50mA", "Fuse:Fuse_1206_3216Metric", "MF-NSMF005/60X-2", "Bourns",
           notes="item 23; 60 V, 50 mA hold - footprint to check (1206)")
 PTC750 = S("Device:Polyfuse", "0.75A", "Fuse:Fuse_1812_4532Metric", "MF-MSMF075/33X-2", "Bourns", notes="item 12")

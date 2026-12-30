@@ -12,7 +12,7 @@ CL21B106KOQNNNE,Samsung,1,"owner, edited board BOM",2026-12-07,owner price
 CL21B475KOFNNNE,Samsung,0.5,"owner, edited board BOM",2026-12-07,owner price
 RT1206BRD07100RL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 RT0603BRD0710KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
-RT0603BRD0731R6KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RT0603BRD0731K6L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 RC1206FR-073K9L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 RC0603FR-07*,Yageo,1.29,DigiKey India RC0603FR-0710KL (R34 s4),2026-12-03,ESTIMATE; applies to every RC0603FR-07 value
 RC0402JR-070RL,Yageo,1.0,estimate,2026-12-07,ESTIMATE
@@ -63,13 +63,13 @@ GRM155R71H223KA12D,Murata,0.5,"owner, edited board BOM",2026-12-07,owner price
 RC0603FR-071ML,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 RC0603FR-07442KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 RC0603FR-07147KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
-RC0603FR-075R1KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
-RC0603FR-074R7KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-075K1L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-074K7L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 RC0603FR-0710KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
-RC0603FR-07120L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
-RC0603FR-072R2KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-07120RL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-072K2L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 RC0603FR-07220KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
-RC0603FR-0724L,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
+RC0603FR-0724RL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 RC0603FR-071KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 RC0603FR-07100KL,Yageo,0.3,"owner, edited board BOM",2026-12-07,owner price
 CELL-18650,TBC,100,owner: under INR 100 (architecture batt line),2026-12-07,"ESTIMATE; about 3,000 mAh, IEC 62133-2 / IS 16046-2 (BIS)"

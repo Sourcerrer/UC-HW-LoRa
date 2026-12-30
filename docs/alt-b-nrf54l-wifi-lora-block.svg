@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5560"/></marker>
+    <style>
+      .t{font-size:13px;fill:#1d2630}.s{font-size:11px;fill:#4a5560}.h{font-size:15px;font-weight:bold;fill:#1d2630}
+      .ln{stroke:#4a5560;stroke-width:1.6;fill:none}
+      .rf{stroke:#c46a00;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="780" fill="#ffffff"/>
+  <text x="30" y="36" font-size="20" font-weight="bold" fill="#1d2630">Alternative (B): one board with BLE 6 + Wi-Fi 6 + LoRa — nRF54L15 + nRF7001 + SX1262</text>
+  <text x="30" y="58" class="s">Proposal, 2026-12-25 · three radio chips + one IO expander (stated per the "never add parts silently" rule) · module BOM ≈ INR 3,155 at 100 pcs (ESTIMATE) · see alternatives-nrf54l-stm32wle.md</text>
+  <rect x="20" y="76" width="1160" height="684" rx="10" fill="none" stroke="#9aa4ad" stroke-dasharray="6 4"/>
+
+  <!-- power -->
+  <rect x="40" y="96" width="300" height="200" rx="8" fill="#fdf1e3" stroke="#c46a00"/>
+  <text x="54" y="118" class="h">Power (D-51, unchanged)</text>
+  <text x="54" y="142" class="t">DC IN 5–32 V → PTC → TVS → Schottky</text>
+  <text x="54" y="162" class="t">LMR51420 → VCHG 4.68 V; USB-C → VCHG</text>
+  <text x="54" y="182" class="t">Battery board BQ25185 → VSYS</text>
+  <text x="54" y="202" class="t">VSYS → RT9080 → 3V3 (600 mA)</text>
+  <text x="54" y="222" class="t">Peak ≈ 300 mA (Wi-Fi TX), bulk 47–100 µF</text>
+  <text x="54" y="242" class="t">3V3 → P-FET gate → 3V3_ISO</text>
+  <text x="54" y="266" class="s">Sleep floor ≈ 14 µA · Wi-Fi TWT idle ≈ 30 µA</text>
+  <text x="54" y="284" class="s">Wi-Fi node ≈ 55 µA avg → years on one 18650</text>
+
+  <!-- MCU -->
+  <rect x="420" y="170" width="340" height="250" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+  <text x="438" y="196" class="h">nRF54L15 (MCU + BLE 6)</text>
+  <text x="438" y="216" class="t">QFN48 6 × 6 mm, 0.4 mm pitch</text>
+  <text x="438" y="236" class="t">Cortex-M33 128 MHz + RISC-V core</text>
+  <text x="438" y="256" class="t">1.5 MB RRAM · 256 KB RAM · 2.9 µA idle</text>
+  <text x="438" y="276" class="t">TrustZone · TF-M · KMU · CRACEN crypto</text>
+  <text x="438" y="296" class="t">tamper controller · immutable boot</text>
+  <text x="438" y="316" class="t">31 GPIO — 31 used · 5 serial — 5 used</text>
+  <text x="438" y="340" class="s">Zephyr / nRF Connect SDK · MCUboot signed images</text>
+  <text x="438" y="358" class="s">LCSC C42458750 · USD 3.22 → INR 394 BOM</text>
+  <text x="438" y="380" class="s">Clocks: 32 MHz crystal + 32.768 kHz crystal</text>
+  <text x="438" y="398" class="s">2 AI on the SAADC · BLE coded PHY for range</text>
+
+  <!-- WiFi -->
+  <rect x="840" y="96" width="320" height="130" rx="8" fill="#fdf1e3" stroke="#c46a00"/>
+  <text x="854" y="118" class="h">nRF7001 — Wi-Fi 6, 2.4 GHz</text>
+  <text x="854" y="140" class="t">TWT 29.5 µA · shutdown 1.7 µA</text>
+  <text x="854" y="160" class="t">40 MHz crystal · VBAT from 3V3</text>
+  <text x="854" y="180" class="t">LCSC C20010662 · USD 3.13 → INR 382</text>
+  <text x="854" y="200" class="s">Option: nRF7002 dual-band, same footprint, +90</text>
+  <text x="854" y="216" class="s">SPI + HOST_IRQ + BUCKEN · 3-wire PTA coex</text>
+  <path class="ln" d="M760,200 H800 V160 H840" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="768" y="190" class="s">SPIM00</text>
+
+  <!-- antenna 2.4 -->
+  <rect x="840" y="246" width="320" height="56" rx="6" fill="#fdf1e3" stroke="#c46a00"/>
+  <text x="854" y="268" class="t">SPDT: BLE + Wi-Fi share one antenna</text>
+  <text x="854" y="288" class="s">U.FL → pigtail → SMA (metal housing, D-37)</text>
+  <path class="rf" d="M1000,226 V246"/>
+  <path class="rf" d="M760,280 H840"/>
+  <text x="768" y="274" class="s">BLE RF</text>
+  <path class="rf" d="M1160,274 H1175" marker-end="url(#ar)"/>
+  <text x="1080" y="320" class="t">2.4 GHz whip →</text>
+
+  <!-- LoRa -->
+  <rect x="840" y="340" width="320" height="130" rx="8" fill="#fdf1e3" stroke="#c46a00"/>
+  <text x="854" y="362" class="h">SX1262 — LoRa, +22 dBm</text>
+  <text x="854" y="384" class="t">TCXO 32 MHz via DIO3 · PE4259 via DIO2</text>
+  <text x="854" y="404" class="t">match + low-pass → π-match → SMA</text>
+  <text x="854" y="424" class="t">LCSC C191341 · USD 1.89 → INR 230</text>
+  <text x="854" y="444" class="s">sleep 0.6 µA · TX 118 mA · Zephyr semtech,sx1262</text>
+  <text x="854" y="460" class="s">LoRa Basics Modem: TS011 relay (TBC)</text>
+  <path class="ln" d="M760,380 H840" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="766" y="372" class="s">SPI +</text><text x="766" y="396" class="s">BUSY/DIO1</text>
+  <path class="rf" d="M1160,410 H1175" marker-end="url(#ar)"/>
+  <text x="1056" y="488" class="t">868 MHz whip →</text>
+
+  <!-- Expander -->
+  <rect x="490" y="450" width="270" height="96" rx="8" fill="#f4f6f8" stroke="#4a5560"/>
+  <text x="502" y="472" class="h">TCA6416A IO expander (+1 IC)</text>
+  <text x="502" y="494" class="t">4 DI · 4 DO EN · 2 × /RE · SX reset</text>
+  <text x="502" y="514" class="t">ISO_EN · BAT_INT/DET · DO fault</text>
+  <text x="502" y="534" class="s">reset with the MCU → DO off (fail-safe)</text>
+  <path class="ln" d="M625,420 V450" marker-end="url(#ar)"/>
+
+  <!-- IO row -->
+  <rect x="40" y="580" width="200" height="110" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="54" y="602" class="h">16 MB SPI NOR</text>
+  <text x="54" y="624" class="t">on the SX1262 SPI bus</text>
+  <text x="54" y="644" class="t">MCUboot slot + log</text>
+  <text x="54" y="664" class="s">Wi-Fi images need it</text>
+
+  <rect x="260" y="580" width="210" height="110" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="274" y="602" class="h">Field RS-485, isolated</text>
+  <text x="274" y="624" class="t">CA-IS2092W · SM712 · PTC</text>
+  <text x="274" y="644" class="t">supply gated off when idle</text>
+  <text x="274" y="664" class="s">≈ 20–40 mA only while polling</text>
+
+  <rect x="490" y="580" width="190" height="110" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="504" y="602" class="h">Stack bus</text>
+  <text x="504" y="624" class="t">THVD1420 · SM712</text>
+  <text x="504" y="644" class="t">2 × Micro-Fit 4-pin</text>
+  <text x="504" y="664" class="s">not isolated (spec §1)</text>
+
+  <rect x="700" y="580" width="240" height="110" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="714" y="602" class="h">Field IO (protected)</text>
+  <text x="714" y="624" class="t">4 DI: opto + TVS + 2 R + diode</text>
+  <text x="714" y="644" class="t">2 AI: 0–10 V / 4–20 mA</text>
+  <text x="714" y="664" class="t">4 DO: TPS4H160B, short-circuit</text>
+  <text x="714" y="680" class="s">protected · no CAN (no controller, no pins)</text>
+
+  <rect x="960" y="580" width="200" height="110" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="974" y="602" class="h">I²C</text>
+  <text x="974" y="624" class="t">Battery board</text>
+  <text x="974" y="644" class="t">Accessory port, JST SH</text>
+  <text x="974" y="664" class="t">Expander</text>
+
+  <path class="ln" d="M440,420 V560 H140 V580" marker-end="url(#ar)"/>
+  <path class="ln" d="M465,420 V550 H365 V580" marker-end="url(#ar)"/>
+  <path class="ln" d="M560,546 V565 H585 V580" marker-end="url(#ar)"/>
+  <path class="ln" d="M700,546 V565 H820 V580" marker-end="url(#ar)"/>
+  <path class="ln" d="M760,410 H800 V560 H1060 V580" marker-end="url(#ar)"/>
+  <path class="ln" d="M340,240 H420" marker-end="url(#ar)"/>
+  <text x="350" y="232" class="s">3V3</text>
+
+  <rect x="40" y="706" width="1120" height="44" rx="8" fill="#f4f6f8" stroke="#9aa4ad"/>
+  <text x="54" y="726" class="t">Radio + MCU block 1,582 vs RAK3172-T 501 (+1,081) · protection + isolation +179 · module BOM ≈ 3,155 (nRF7002: 3,245) · Wi-Fi + BLE module + LoRa module today: 3,854</text>
+  <text x="54" y="742" class="s">Own RF certification for 865 MHz + 2.4 GHz (+5 GHz with nRF7002) ≈ INR 3–5 lakh one-off (ESTIMATE) · 4-layer PCB · prototypes on a CM (0.4 mm QFN)</text>
+</svg>

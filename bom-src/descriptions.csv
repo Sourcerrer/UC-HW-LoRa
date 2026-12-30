@@ -34,17 +34,17 @@ SM04B-SRSS-TB(LF)(SN),4 pin,"Connector, wire-to-board header, JST SH, 4 pins, 1.
 RC0402JR-070RL,0R,"Resistor, chip 0402, 0 ohm jumper, 1/16 W, thick film",Panasonic ERJ-2GE0R00X | Vishay CRCW04020000Z0ED | UniOhm 0402WGF0000TCE
 RC0603FR-071ML,1M,"Resistor, chip 0603, 1 Mohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1004V | Vishay CRCW06031M00FKEA | UniOhm 0603WAF1004T5E
 RC0603FR-07147KL,147k,"Resistor, chip 0603, 147 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1473V | Vishay CRCW0603147KFKEA | UniOhm 0603WAF1473T5E
-RC0603FR-075R1KL,5.1k,"Resistor, chip 0603, 5.1 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF5101V | Vishay CRCW06035K10FKEA | UniOhm 0603WAF5101T5E
-RC0603FR-074R7KL,4.7k,"Resistor, chip 0603, 4.7 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF4701V | Vishay CRCW06034K70FKEA | UniOhm 0603WAF4701T5E
+RC0603FR-075K1L,5.1k,"Resistor, chip 0603, 5.1 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF5101V | Vishay CRCW06035K10FKEA | UniOhm 0603WAF5101T5E
+RC0603FR-074K7L,4.7k,"Resistor, chip 0603, 4.7 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF4701V | Vishay CRCW06034K70FKEA | UniOhm 0603WAF4701T5E
 RC0603FR-0710KL,10k,"Resistor, chip 0603, 10 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1002V | Vishay CRCW060310K0FKEA | UniOhm 0603WAF1002T5E
-RC0603FR-07120L,120R,"Resistor, chip 0603, 120 ohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1200V | Vishay CRCW0603120RFKEA | UniOhm 0603WAF1200T5E
+RC0603FR-07120RL,120R,"Resistor, chip 0603, 120 ohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1200V | Vishay CRCW0603120RFKEA | UniOhm 0603WAF1200T5E
 RC0603FR-07100KL,100k,"Resistor, chip 0603, 100 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1003V | Vishay CRCW0603100KFKEA | UniOhm 0603WAF1003T5E
 RC1206FR-073K9L,3.9k,"Resistor, chip 1206, 3.9 kohm, 1 %, 1/4 W, thick film",Panasonic ERJ-8ENF3901V | Vishay CRCW12063K90FKEA | UniOhm 1206W4F3901T5E
-RC0603FR-072R2KL,2.2k,"Resistor, chip 0603, 2.2 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF2201V | Vishay CRCW06032K20FKEA | UniOhm 0603WAF2201T5E
+RC0603FR-072K2L,2.2k,"Resistor, chip 0603, 2.2 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF2201V | Vishay CRCW06032K20FKEA | UniOhm 0603WAF2201T5E
 RC0603FR-07220KL,220k,"Resistor, chip 0603, 220 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF2203V | Vishay CRCW0603220KFKEA | UniOhm 0603WAF2203T5E
-RT0603BRD0731R6KL,31.6k,"Resistor, chip 0603, 31.6 kohm, 0.1 %, 25 ppm/C, 1/10 W, thin film",Panasonic ERA-3AEB3162V | Vishay TNPW060331K6BEEA | Susumu RG1608P-3162-B-T5
+RT0603BRD0731K6L,31.6k,"Resistor, chip 0603, 31.6 kohm, 0.1 %, 25 ppm/C, 1/10 W, thin film",Panasonic ERA-3AEB3162V | Vishay TNPW060331K6BEEA | Susumu RG1608P-3162-B-T5
 RT0603BRD0710KL,10k,"Resistor, chip 0603, 10 kohm, 0.1 %, 25 ppm/C, 1/10 W, thin film",Panasonic ERA-3AEB103V | Vishay TNPW060310K0BEEA | Susumu RG1608P-103-B-T5
-RC0603FR-0724L,24R,"Resistor, chip 0603, 24 ohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF24R0V | Vishay CRCW060324R0FKEA | UniOhm 0603WAF24R0T5E
+RC0603FR-0724RL,24R,"Resistor, chip 0603, 24 ohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF24R0V | Vishay CRCW060324R0FKEA | UniOhm 0603WAF24R0T5E
 RT1206BRD07100RL,100R,"Resistor, chip 1206, 100 ohm, 0.1 %, 25 ppm/C, 1/4 W, thin film (4-20 mA shunt)",Panasonic ERA-8AEB101V | Vishay TNPW1206100RBEEA | Susumu RG3216P-101-B-T5
 RC0603FR-071KL,1k,"Resistor, chip 0603, 1 kohm, 1 %, 1/10 W, thick film",Panasonic ERJ-3EKF1001V | Vishay CRCW06031K00FKEA | UniOhm 0603WAF1001T5E
 RC0603JR-070RL,0R,"Resistor, chip 0603, 0 ohm jumper, 1/10 W, thick film",Panasonic ERJ-3GEY0R00V | Vishay CRCW06030000Z0EA | UniOhm 0603WAF0000T5E

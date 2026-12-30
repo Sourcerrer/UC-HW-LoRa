@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- 2026-12-29: schematic regenerated (159 parts, ERC 0 errors).
+  - Fault fixed, field RS-485: the SM712 clamp and the termination sat on the terminal side of the PTCs, so 24 V on the terminals would have destroyed the clamp (PRD IO-5). The PTCs are now at the terminal. Termination 2 x 56 R pulse-proof (1206) instead of 120 R 0603.
+  - Yageo resistor codes corrected in the schematic and in `bom-src/` (for example RC0603FR-074R7KL is RC0603FR-074K7L). The issued BOM V0.1 still has the wrong codes and the old termination resistor: do not order from it.
+  - Notes: field RS-485 protocol set by configuration (PRD FB-5); stack bus 115,200 baud, modules only.
 - 2026-12-08 (owner): R3 442 k (buck enable divider) split into 2 x 220 k in series (440 k; start 4.0 V, stop 3.5 V unchanged), schematic regenerated, ERC 0 errors, netlist checked. Antenna RAKwireless RAKARJ20 at INR 100 (local quote via IBIS Ventures pending; Seeed 318020269 now an alternate). Ceramic capacitors capped at INR 1. PCB max 60 x 60 mm (or 40 x 60 mm). Battery board + cell costed at INR 250 (board 150 + cell 100; target 200).
 - 2026-12-08: BOM V0.1 issued (owner): `bom/V0.1/` holds only two documents, each as Excel + PDF (A4 landscape, BOM version, date, "Prepared by: Anup Thakar"): the UC-LORA assembly BOM (board components with reference designators, INR 1,368.90) and the UC-LORA BOM for purchasing (all parts, no reference designators: board 1,368.90 + module items 416.00 + battery build 250.00 = INR 2,034.90). Description column (`bom-src/descriptions.csv`) and Value column (max 0.8 in); 3 alternates for every resistor and capacitor. Working files moved to `bom-src/`; `bom/draft-bom.csv` removed.
 - 2026-12-08: Full BOM on one page (owner): `lora-full-bom.csv` gets a Sr No column (1-74, part lines only); `tools/bom_page.py` prints it as `bom/lora-full-bom.pdf`, one A3 landscape page. Total INR 2,261.80 (battery build), INR 2,414.60 with the adapter.

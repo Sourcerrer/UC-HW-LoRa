@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5560"/></marker>
+    <style>
+      .t{font-size:13px;fill:#1d2630}.s{font-size:11px;fill:#4a5560}.h{font-size:15px;font-weight:bold;fill:#1d2630}
+      .ln{stroke:#4a5560;stroke-width:1.6;fill:none}
+      .rf{stroke:#c46a00;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="720" fill="#ffffff"/>
+  <text x="30" y="36" font-size="20" font-weight="bold" fill="#1d2630">LoRa module — alternative (A): STM32WLE5CCU6 chip-down</text>
+  <text x="30" y="58" class="s">Proposal, 2026-12-25 · same IO, power and interfaces as the RAK3172-T build · module BOM ≈ INR 2,296 at 100 pcs (ESTIMATE) · see alternatives-nrf54l-stm32wle.md</text>
+  <rect x="20" y="76" width="1160" height="620" rx="10" fill="none" stroke="#9aa4ad" stroke-dasharray="6 4"/>
+
+  <!-- power -->
+  <rect x="40" y="96" width="330" height="190" rx="8" fill="#fdf1e3" stroke="#c46a00"/>
+  <text x="54" y="118" class="h">Power (D-51, unchanged)</text>
+  <text x="54" y="142" class="t">DC IN 5–32 V → PTC → TVS → Schottky → BUS_V</text>
+  <text x="54" y="162" class="t">LMR51420 buck → VCHG 4.68 V (ext. power only)</text>
+  <text x="54" y="182" class="t">USB-C 5 V → Schottky → VCHG</text>
+  <text x="54" y="202" class="t">Battery socket: VCHG out, VSYS back (BQ25185)</text>
+  <text x="54" y="222" class="t">VSYS → RT9080 LDO → 3V3 (2 µA Iq, 600 mA)</text>
+  <text x="54" y="242" class="t">3V3 → P-FET gate → 3V3_ISO (RS-485 isolation)</text>
+  <text x="54" y="266" class="s">Sleep floor ≈ 9 µA from the cell (ESTIMATE)</text>
+
+  <!-- MCU -->
+  <rect x="440" y="150" width="330" height="250" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+  <text x="458" y="176" class="h">STM32WLE5CCU6</text>
+  <text x="458" y="196" class="t">UFQFPN48 7 × 7 mm, 0.5 mm pitch</text>
+  <text x="458" y="216" class="t">Cortex-M4 48 MHz · 256 KB flash · 64 KB RAM</text>
+  <text x="458" y="236" class="t">Sub-GHz radio (SX126x core), +22 dBm RFO_HP</text>
+  <text x="458" y="256" class="t">AES-256 · PKA · TRNG · RDP / PCROP</text>
+  <text x="458" y="276" class="t">29 GPIO — all used (today's RAK3172 pin map)</text>
+  <text x="458" y="300" class="s">PB0 = VDD_TCXO · PC14/15 = 32.768 kHz</text>
+  <text x="458" y="318" class="s">PB8 = RF switch · PC13 = RS485_ISO_EN</text>
+  <text x="458" y="336" class="s">SWD shared with DO3 / DO4 (as today)</text>
+  <text x="458" y="360" class="s">Zephyr: st,stm32wl-subghz-radio + LoRaMac-node</text>
+  <text x="458" y="380" class="s">LCSC C2888218 · USD 3.98 at 100 → INR 486 BOM</text>
+
+  <!-- clocks -->
+  <rect x="440" y="96" width="150" height="40" rx="6" fill="#f4f6f8" stroke="#4a5560"/>
+  <text x="452" y="121" class="t">TCXO 32 MHz ±2 ppm</text>
+  <rect x="620" y="96" width="150" height="40" rx="6" fill="#f4f6f8" stroke="#4a5560"/>
+  <text x="634" y="121" class="t">32.768 kHz crystal</text>
+  <path class="ln" d="M515,136 V150" marker-end="url(#ar)"/>
+  <path class="ln" d="M695,136 V150" marker-end="url(#ar)"/>
+
+  <!-- RF chain -->
+  <rect x="830" y="150" width="170" height="70" rx="6" fill="#fdf1e3" stroke="#c46a00"/>
+  <text x="842" y="174" class="t">TX match + low-pass</text>
+  <text x="842" y="194" class="t">RX balun (≈ 18 parts</text>
+  <text x="842" y="212" class="t">or ST IPD, TBC)</text>
+  <rect x="830" y="250" width="170" height="50" rx="6" fill="#fdf1e3" stroke="#c46a00"/>
+  <text x="842" y="272" class="t">PE4259 SPDT</text>
+  <text x="842" y="290" class="s">LCSC C470892</text>
+  <rect x="830" y="330" width="170" height="50" rx="6" fill="#fdf1e3" stroke="#c46a00"/>
+  <text x="842" y="352" class="t">π-match → SMA</text>
+  <text x="842" y="370" class="s">50 Ω coplanar trace</text>
+  <path class="rf" d="M770,185 H830"/>
+  <path class="rf" d="M915,220 V250"/>
+  <path class="rf" d="M915,300 V330"/>
+  <path class="rf" d="M1000,355 H1060" marker-end="url(#ar)"/>
+  <text x="1064" y="350" class="t">868 MHz</text>
+  <text x="1064" y="366" class="t">whip</text>
+  <path class="ln" d="M770,290 H810 V275 H830" marker-end="url(#ar)"/>
+  <text x="776" y="306" class="s">PB8</text>
+
+  <!-- IO -->
+  <rect x="40" y="440" width="200" height="120" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="54" y="462" class="h">16 MB SPI NOR</text>
+  <text x="54" y="484" class="t">W25Q128JV on SPI1</text>
+  <text x="54" y="504" class="t">MCUboot slot + LittleFS log</text>
+  <text x="54" y="524" class="s">deep power-down ≈ 1 µA</text>
+
+  <rect x="260" y="440" width="210" height="120" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="274" y="462" class="h">Field RS-485, isolated</text>
+  <text x="274" y="484" class="t">CA-IS2092W (+ iso DC-DC)</text>
+  <text x="274" y="504" class="t">SM712 · 2 PTC · term switch</text>
+  <text x="274" y="524" class="s">supply gated off when idle</text>
+  <text x="274" y="542" class="s">USART1 · DE on BOOT0 · RE PB12</text>
+
+  <rect x="490" y="440" width="190" height="120" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="504" y="462" class="h">Stack bus</text>
+  <text x="504" y="484" class="t">THVD1420 · SM712</text>
+  <text x="504" y="504" class="t">2 × Micro-Fit 4-pin</text>
+  <text x="504" y="524" class="s">USART2 · not isolated (spec)</text>
+
+  <rect x="700" y="440" width="230" height="120" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="714" y="462" class="h">Field IO (protected)</text>
+  <text x="714" y="484" class="t">4 DI: opto + TVS + 2 R + diode</text>
+  <text x="714" y="504" class="t">2 AI: 0–10 V / 4–20 mA, clamps</text>
+  <text x="714" y="524" class="t">4 DO: TPS4H160B, current limit</text>
+  <text x="714" y="544" class="s">+ thermal shutdown per channel</text>
+
+  <rect x="950" y="440" width="210" height="120" rx="8" fill="#eef7ee" stroke="#3c7d3c"/>
+  <text x="964" y="462" class="h">I²C</text>
+  <text x="964" y="484" class="t">Battery board (BQ25185)</text>
+  <text x="964" y="504" class="t">Accessory port, JST SH</text>
+  <text x="964" y="524" class="s">PA11 / PA12</text>
+
+  <path class="ln" d="M520,400 V420 H140 V440" marker-end="url(#ar)"/>
+  <path class="ln" d="M560,400 V420 H365 V440" marker-end="url(#ar)"/>
+  <path class="ln" d="M600,400 V440" marker-end="url(#ar)"/>
+  <path class="ln" d="M650,400 V420 H815 V440" marker-end="url(#ar)"/>
+  <path class="ln" d="M700,400 V410 H1055 V440" marker-end="url(#ar)"/>
+  <path class="ln" d="M370,220 H440" marker-end="url(#ar)"/>
+  <text x="380" y="212" class="s">3V3</text>
+
+  <rect x="40" y="590" width="1120" height="90" rx="8" fill="#f4f6f8" stroke="#9aa4ad"/>
+  <text x="54" y="614" class="h">vs the RAK3172-T baseline</text>
+  <text x="54" y="636" class="t">Radio block 723 vs 501 (+222) · protection and isolation rules +179 · module BOM ≈ 2,296 vs 1,895 · own RF layout, RF test and WPC ETA ≈ INR 1.5–3 lakh one-off (ESTIMATE)</text>
+  <text x="54" y="656" class="t">Same SoC, same Zephyr driver, same net names → firmware almost unchanged. Pays only with an ST quote near USD 2.5 at volume.</text>
+</svg>
